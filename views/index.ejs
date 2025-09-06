@@ -1,0 +1,26 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+   
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="/stylesheets/style.css">
+    
+  </head>
+  <body class="bg-zinc-900">
+    <div class="nav mx-7 my-2">
+     <a href="/read" class="text-blue-500 text-xl">Read</a>
+    </div>
+    <div class="mx-8 my-10 text-white ">
+        <h1 class="text-2xl mb-5">Create User</h1>
+       <form action="/create" method="post">
+        <input type="text" placeholder="Name" name="name" class="border-3 border-green-300 outline-none rounded-md px-5 py-2">
+        <input type="text" placeholder="Email" name="email" class="border-3 border-green-300 outline-none rounded-md px-5 py-2">
+         <input type="text" placeholder="Image URL" name="img" class="border-3 border-green-300 outline-none rounded-md px-5 py-2">
+
+         <button type="submit" value="create user" class="px-5 ml-3 border-3 border-blue-800 py-2 bg-blue-500 rounded-lg">Create User</button>
+       </form>
+    </div>
+  </body>
+</html>

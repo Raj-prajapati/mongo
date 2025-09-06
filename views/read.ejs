@@ -1,0 +1,47 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+   
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="/stylesheets/style.css">
+    
+  </head>
+  <body class="bg-zinc-900">
+
+    <div class="nav mx-7 my-2">
+     <a href="/" class="text-blue-500 text-xl">Back To Home</a>
+    </div>
+    <div class="mx-8 my-10 text-white ">
+        <h1 class="text-2xl mb-5">All Users</h1>
+        <div class="users flex flex-wrap gap-5">
+            <% users.forEach((user)=>{ %>
+                <div class="user max-w-72 p-4 bg-zinc-800 rounded-lg overflow-hidden">
+                <div class="w-full h-62 bg-amber-700"><img src="<%=user.img%>" class="h-full w-full object-cover object-top" alt=""></div>
+                <h3 class="text-xl mt-2 tracking-tighter mx-2"><%= user.name%></h3>
+                <h4 class="text-x mt-2 tracking-tighter mx-2"><%= user.email%></h4>
+                <div class="flex gap-3 my-2">
+                    <a href="/edit/<%=user._id%>" class="bg-blue-500 mx-2 font-bold my-1 rounded-lg px-5 py-2">Edit</a>
+                    <a href="/delete/<%=user._id%>" class="bg-red-500 rounded-lg mx-4 font-bold my-1 px-5 py-2 px-2">Delete</a>
+                </div>
+
+            </div>
+           <% })%>
+
+            <!-- <div class="user max-w-72 p-4 bg-zinc-800 rounded-lg">
+                <div class="w-full h-52 bg-amber-700"></div>
+                <h3 class="text-xl mt-4 tracking-tighter mx-2">Name</h3>
+                <h4 class="text-x mt-4 tracking-tighter mx-2">animus@gmail.com</h4>
+                <div class="flex gap-3 my-2">
+                    <a href="" class="bg-blue-500 mx-4 font-bold my-2 rounded-lg px-5 py-2">Edit</a>
+                    <a href="" class="bg-red-500 rounded-lg mx-4 font-bold my-2 px-5 py-2 px-2">Delete</a>
+                </div>
+
+            </div> -->
+
+        </div>
+       
+    </div>
+  </body>
+</html>
